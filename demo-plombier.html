@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plombier à Reims — Dépannage & Urgence 7j/7 | Plomberie Garnier</title>
+<meta name="description" content="Plombier à Reims et sa périphérie. Dépannage urgent 7j/7, recherche de fuite, chauffe-eau, salle de bains. Devis gratuit, prix annoncé avant intervention.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230B2239'/%3E%3Ccircle cx='64' cy='64' r='30' fill='none' stroke='%23FF7A1A' stroke-width='12'/%3E%3Crect x='58' y='14' width='12' height='30' rx='6' fill='%23FF7A1A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Plomberie Garnier",
+  "description": "Plombier à Reims : dépannage urgent, recherche de fuite, chauffe-eau, rénovation de salle de bains.",
+  "telephone": "+33326098765",
+  "address": {"@type": "PostalAddress", "addressLocality": "Reims", "postalCode": "51100", "addressCountry": "FR"},
+  "areaServed": [{"@type":"City","name":"Reims"},{"@type":"City","name":"Tinqueux"},{"@type":"City","name":"Cormontreuil"},{"@type":"City","name":"Bétheny"}],
+  "openingHours": "Mo-Su 00:00-24:00",
+  "priceRange": "€€"
+}
+</script>
+<style>
+/* ============ BASE ============ */
+:root{
+  --navy:#0B2239;
+  --navy-2:#143A5E;
+  --orange:#F4711F;
+  --orange-dark:#D85E10;
+  --ink:#16283B;
+  --muted:rgba(22,40,59,.68);
+  --bg:#F5F7FA;
+  --line:rgba(11,34,57,.1);
+  --radius:18px;
+  --shadow-sm:0 2px 10px rgba(11,34,57,.07);
+  --shadow:0 16px 40px rgba(11,34,57,.14);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font-h:'Sora',sans-serif;
+  --font-b:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);font-size:16.5px;line-height:1.65;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+h1,h2,h3{font-family:var(--font-h);line-height:1.18;letter-spacing:-.02em;color:var(--navy)}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+@media(max-width:640px){section{padding:60px 0}}
+.eyebrow{display:inline-block;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:var(--orange);margin-bottom:14px}
+.sec-head{max-width:640px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.sec-head p{color:var(--muted);margin-top:14px}
+
+/* ============ BOUTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-h);font-weight:700;font-size:1rem;padding:16px 28px;border-radius:14px;border:none;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s;min-height:52px}
+.btn svg{width:19px;height:19px;flex-shrink:0}
+.btn-call{background:var(--orange);color:#fff;box-shadow:0 8px 24px rgba(244,113,31,.35)}
+.btn-call:hover{background:var(--orange-dark);transform:translateY(-2px);box-shadow:0 12px 30px rgba(244,113,31,.45)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+
+/* ============ TOPBAR + HEADER ============ */
+.topbar{background:var(--navy);color:#fff;font-size:.85rem;padding:9px 0}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.topbar .left{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.85)}
+.topbar .pulse{width:8px;height:8px;border-radius:50%;background:#3DDC84;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.5)}70%{box-shadow:0 0 0 7px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.topbar a{font-weight:700;color:#fff}
+.topbar a:hover{text-decoration:underline}
+@media(max-width:560px){.topbar .left span.txt{display:none}}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:11px;font-family:var(--font-h)}
+.logo .mark{width:40px;height:40px;border-radius:11px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo .mark svg{width:22px;height:22px}
+.logo .name{font-weight:800;font-size:1.05rem;color:var(--navy);line-height:1.1}
+.logo .name small{display:block;font-family:var(--font-b);font-weight:600;font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--orange)}
+.nav-links{display:flex;gap:30px;font-weight:600;font-size:.93rem}
+.nav-links a{color:var(--ink);position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--orange);transition:right .25s var(--ease)}
+.nav-links a:hover::after{right:0}
+.nav .btn{padding:12px 20px;min-height:44px;font-size:.92rem}
+@media(max-width:880px){.nav-links{display:none}}
+
+/* ============ HERO ============ */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,#0E2B47 55%,#143A5E 100%);color:#fff;padding:84px 0 92px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(244,113,31,.22),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.hero h1{color:#fff;font-size:clamp(2.1rem,4.8vw,3.3rem)}
+.hero h1 .hl{color:var(--orange)}
+.hero .lead{color:rgba(255,255,255,.82);margin-top:18px;font-size:1.12rem;max-width:480px}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px}
+.hero-badges li{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.85)}
+.hero-badges svg{width:17px;height:17px;color:var(--orange);flex-shrink:0}
+.hero-visual{position:relative}
+.hero-visual .ph{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);aspect-ratio:4/3.2;background:var(--navy-2)}
+.hero-visual .ph img{width:100%;height:100%;object-fit:cover}
+.float-card{position:absolute;left:-22px;bottom:-22px;background:#fff;color:var(--ink);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:13px;animation:floatY 5s ease-in-out infinite}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.float-card .ic{width:42px;height:42px;border-radius:12px;background:rgba(244,113,31,.14);color:var(--orange);display:flex;align-items:center;justify-content:center}
+.float-card .ic svg{width:22px;height:22px}
+.float-card strong{display:block;font-family:var(--font-h);font-size:.98rem;color:var(--navy)}
+.float-card span{font-size:.8rem;color:var(--muted)}
+@media(max-width:880px){.float-card{left:12px;bottom:-18px}}
+
+/* ============ BANDEAU URGENCE ============ */
+.urgence{background:var(--orange);color:#fff;padding:22px 0}
+.urgence .container{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center}
+.urgence p{font-family:var(--font-h);font-weight:700;font-size:1.08rem}
+.urgence a{background:#fff;color:var(--orange-dark);font-family:var(--font-h);font-weight:800;padding:10px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;transition:transform .2s var(--ease)}
+.urgence a:hover{transform:scale(1.04)}
+.urgence a svg{width:17px;height:17px}
+
+/* ============ SERVICES ============ */
+.services{background:var(--bg)}
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:880px){.srv-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.srv-grid{grid-template-columns:1fr}}
+.srv{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.srv:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.srv .ic{width:50px;height:50px;border-radius:13px;background:rgba(244,113,31,.12);color:var(--orange);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.srv .ic svg{width:25px;height:25px}
+.srv h3{font-size:1.15rem;margin-bottom:8px}
+.srv p{color:var(--muted);font-size:.94rem}
+.srv .tag{display:inline-block;margin-top:14px;font-size:.76rem;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.08em}
+
+/* ============ REASSURANCE ============ */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+@media(max-width:880px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+.why{display:flex;flex-direction:column;gap:12px}
+.why .ic{width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center}
+.why .ic svg{width:21px;height:21px}
+.why h3{font-size:1.06rem}
+.why p{color:var(--muted);font-size:.92rem}
+
+/* ============ GALERIE ============ */
+.gallery{background:var(--navy);color:#fff}
+.gallery .sec-head h2,.gallery .eyebrow{color:#fff}
+.gallery .eyebrow{color:var(--orange)}
+.gallery .sec-head p{color:rgba(255,255,255,.75)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:880px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+.gal{border-radius:16px;overflow:hidden;aspect-ratio:1/1.05;position:relative;background:var(--navy-2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.gal:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:.84rem;font-weight:600;background:linear-gradient(transparent,rgba(11,34,57,.85));color:#fff}
+
+/* ============ ZONES ============ */
+.zones-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:820px){.zones-wrap{grid-template-columns:1fr}}
+.zone-chips{display:flex;flex-wrap:wrap;gap:10px}
+.zone-chips li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:7px}
+.zone-chips svg{width:14px;height:14px;color:var(--orange)}
+.zone-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.zone-visual{background:linear-gradient(145deg,var(--navy),var(--navy-2));border-radius:24px;padding:36px;color:#fff;text-align:center}
+.zone-visual .big{font-family:var(--font-h);font-weight:800;font-size:3rem;color:var(--orange);line-height:1}
+.zone-visual p{margin-top:8px;color:rgba(255,255,255,.8);font-size:.95rem}
+.zone-visual .sep{height:1px;background:rgba(255,255,255,.15);margin:24px 0}
+
+/* ============ PROCESS ============ */
+.process{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:var(--font-h);font-weight:800;font-size:2.4rem;color:transparent;-webkit-text-stroke:1.5px rgba(244,113,31,.55);display:block;margin-bottom:14px;line-height:1}
+.step h3{font-size:1.12rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* ============ AVIS ============ */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:820px){.reviews-grid{grid-template-columns:1fr}}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.review .stars{color:var(--orange);letter-spacing:3px;font-size:.95rem;margin-bottom:14px}
+.review p{font-size:.96rem;color:var(--ink)}
+.review footer{margin-top:18px;display:flex;align-items:center;gap:12px}
+.review .avatar{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--font-h);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.review strong{display:block;font-size:.92rem}
+.review span{font-size:.8rem;color:var(--muted)}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:15px;margin-bottom:13px;overflow:hidden}
+.faq-q{width:100%;background:none;border:none;font-family:var(--font-h);font-weight:700;font-size:1.02rem;color:var(--navy);text-align:left;padding:20px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-q .pm{width:22px;height:22px;flex-shrink:0;position:relative}
+.faq-q .pm::before,.faq-q .pm::after{content:"";position:absolute;background:var(--orange);border-radius:2px;transition:transform .3s var(--ease)}
+.faq-q .pm::before{left:0;right:0;top:10px;height:2.5px}
+.faq-q .pm::after{top:0;bottom:0;left:10px;width:2.5px}
+.faq-item.open .pm::after{transform:scaleY(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.faq-a p{padding:0 22px 20px;color:var(--muted);font-size:.95rem}
+
+/* ============ CONTACT ============ */
+.contact{background:linear-gradient(160deg,var(--navy),#0E2B47);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+.contact h2{color:#fff;font-size:clamp(1.8rem,4vw,2.5rem)}
+.contact .sub{color:rgba(255,255,255,.78);margin-top:14px;max-width:440px}
+.contact-direct{margin-top:32px;display:flex;flex-direction:column;gap:18px}
+.contact-direct a,.contact-direct .row{display:flex;align-items:center;gap:14px;font-weight:600}
+.contact-direct .ci{width:46px;height:46px;border-radius:13px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-direct .ci svg{width:21px;height:21px;color:var(--orange)}
+.contact-direct .ck{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.55);font-weight:600}
+.form-card{background:#fff;border-radius:22px;padding:34px;color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.form-card h3{font-size:1.3rem;margin-bottom:6px}
+.form-card .fc-sub{color:var(--muted);font-size:.9rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;font-size:.86rem;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid rgba(11,34,57,.18);border-radius:12px;font-family:var(--font-b);font-size:.96rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(244,113,31,.16)}
+.field textarea{resize:vertical;min-height:96px}
+.form-ok{display:none;text-align:center;padding:34px 10px}
+.form-ok svg{width:52px;height:52px;color:#22A06B;margin:0 auto 14px}
+.form-ok strong{font-family:var(--font-h);font-size:1.15rem;color:var(--navy);display:block;margin-bottom:6px}
+.form-ok p{color:var(--muted);font-size:.93rem}
+.form-note{font-size:.78rem;color:var(--muted);margin-top:10px;text-align:center}
+
+/* ============ FOOTER ============ */
+footer{background:#081A2C;color:rgba(255,255,255,.75);padding:44px 0 30px;font-size:.92rem}
+footer .top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer .logo .name{color:#fff}
+footer .links{display:flex;gap:24px;flex-wrap:wrap}
+footer .links a:hover{color:#fff}
+footer .bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:rgba(255,255,255,.5)}
+
+/* ============ BADGE DÉMO ============ */
+.demo-badge{position:fixed;bottom:18px;right:18px;z-index:60;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:700;font-size:.82rem;color:var(--navy);box-shadow:var(--shadow);display:flex;align-items:center;gap:8px}
+.demo-badge:hover{background:var(--bg)}
+.demo-badge .dot{width:8px;height:8px;border-radius:50%;background:#2563FF}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .float-card{animation:none}
+  .topbar .pulse{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="container">
+    <div class="left"><span class="pulse"></span><span class="txt">Disponible maintenant —</span> dépannage 7j/7 à Reims</div>
+    <a href="tel:+33326098765">03 26 09 87 65</a>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="Plomberie Garnier — accueil">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#F4711F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+      <span class="name">Plomberie Garnier<small>Reims · Artisan plombier</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#zones">Zones</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#avis">Avis</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="tel:+33326098765" class="btn btn-call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      Appeler
+    </a>
+  </div>
+</header>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero" style="padding-top:84px">
+  <div class="container hero-grid">
+    <div>
+      <h1>Plombier à Reims, <span class="hl">dépannage rapide</span> 7j/7</h1>
+      <p class="lead">Fuite, panne de chauffe-eau, canalisation bouchée ? Un artisan plombier intervient chez vous, à Reims et en périphérie, avec un prix annoncé avant toute intervention.</p>
+      <div class="cta-row">
+        <a href="tel:+33326098765" class="btn btn-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          03 26 09 87 65
+        </a>
+        <a href="#devis" class="btn btn-ghost">Devis gratuit en ligne</a>
+      </div>
+      <ul class="hero-badges">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Devis gratuit</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Assurance décennale</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Prix annoncé avant intervention</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ph">
+        <img src="img/plombier-evier.jpg" alt="Plombier réparant une canalisation sous un évier à Reims" loading="eager" onerror="this.style.display='none'">
+      </div>
+      <div class="float-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+        <div><strong>Intervention rapide</strong><span>Créneau confirmé par téléphone</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANDEAU URGENCE ============ -->
+<div class="urgence">
+  <div class="container">
+    <p>Urgence fuite ou dégât des eaux ? On décroche.</p>
+    <a href="tel:+33326098765">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      Appeler maintenant
+    </a>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Nos services</span>
+      <h2>Tous vos travaux de plomberie à Reims</h2>
+      <p>Du dépannage en urgence à la rénovation complète de votre salle de bains, un seul artisan pour tout suivre.</p>
+    </div>
+    <div class="srv-grid">
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7c3 3.6 6 6.9 6 10.3a6 6 0 0 1-12 0c0-3.4 3-6.7 6-10.3z"/></svg></div>
+        <h3>Dépannage d'urgence</h3>
+        <p>Fuite d'eau, robinet bloqué, WC hors service : intervention prioritaire à Reims et alentours, 7 jours sur 7.</p>
+        <span class="tag">7j/7</span>
+      </article>
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Recherche de fuite</h3>
+        <p>Localisation précise sans casse inutile : on identifie l'origine avant d'ouvrir quoi que ce soit.</p>
+        <span class="tag">Sans destruction</span>
+      </article>
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M8 21h8M10 21v-3a4 4 0 0 1-4-4V9h12v5a4 4 0 0 1-4 4v3"/><path d="M4 9h16"/></svg></div>
+        <h3>Chauffe-eau & ballon</h3>
+        <p>Remplacement, installation et entretien de chauffe-eau électriques et thermodynamiques.</p>
+        <span class="tag">Toutes marques</span>
+      </article>
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 12h18M12 12v9"/></svg></div>
+        <h3>Salle de bains</h3>
+        <p>Rénovation partielle ou complète : douche, baignoire, meubles vasque, robinetterie. Un seul interlocuteur.</p>
+        <span class="tag">Clé en main</span>
+      </article>
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c2-3 4-4 8-4s6 1 8 4M4 12c2 3 4 4 8 4s6-1 8-4M4 12h16"/></svg></div>
+        <h3>Débouchage canalisation</h3>
+        <p>Évier, douche, WC, colonne d'immeuble : débouchage au furet ou haute pression selon le besoin.</p>
+        <span class="tag">Curage inclus</span>
+      </article>
+      <article class="srv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Entretien & petits travaux</h3>
+        <p>Remplacement de robinetterie, joints, mécanismes WC, raccordements lave-linge et lave-vaisselle.</p>
+        <span class="tag">Sur devis</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REASSURANCE ============ -->
+<section id="confiance">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Pourquoi nous</span>
+      <h2>La confiance avant tout</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+        <h3>Prix transparent</h3>
+        <p>Le tarif est annoncé et validé avec vous avant le début de l'intervention. Pas de surprise sur la facture.</p>
+      </div>
+      <div class="why reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"/></svg></span>
+        <h3>Travail garanti</h3>
+        <p>Artisan assuré en responsabilité civile et décennale. Les réparations sont garanties pièces et main-d'œuvre.</p>
+      </div>
+      <div class="why reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3 8-8M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></span>
+        <h3>Chantier propre</h3>
+        <p>Protection des sols, nettoyage en fin d'intervention, évacuation des anciens équipements.</p>
+      </div>
+      <div class="why reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <h3>Artisan local</h3>
+        <p>Basé à Reims : des délais courts et un interlocuteur que vous pouvez rappeler après le chantier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ GALERIE ============ -->
+<section class="gallery" id="realisations">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Réalisations</span>
+      <h2>Des interventions soignées</h2>
+      <p>Quelques chantiers récents à Reims et dans la périphérie.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal reveal">
+        <img src="img/plombier-chauffeeau.jpg" alt="Installation de chauffe-eau et tuyaux cuivre à Reims" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <figcaption>Reprise de réseau — Reims centre</figcaption>
+      </figure>
+      <figure class="gal reveal">
+        <img src="img/plombier-robinet.jpg" alt="Robinetterie chromée installée par notre plombier" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <figcaption>Remplacement robinetterie — Tinqueux</figcaption>
+      </figure>
+      <figure class="gal reveal">
+        <img src="img/plombier-sdb.jpg" alt="Salle de bains rénovée avec robinetterie neuve près de Reims" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <figcaption>Salle de bains — Cormontreuil</figcaption>
+      </figure>
+      <figure class="gal reveal">
+        <img src="img/demo-plomberie.jpg" alt="Plombier en intervention sous un évier de cuisine" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <figcaption>Dépannage cuisine — Bétheny</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ZONES ============ -->
+<section id="zones">
+  <div class="container zones-wrap">
+    <div class="reveal">
+      <span class="eyebrow">Zone d'intervention</span>
+      <h2 style="font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:24px">Reims et sa périphérie</h2>
+      <ul class="zone-chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Reims</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Tinqueux</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Cormontreuil</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Bétheny</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Saint-Brice-Courcelles</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Witry-lès-Reims</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Taissy</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/></svg>Saint-Léonard</li>
+      </ul>
+      <p class="zone-note">Vous êtes un peu plus loin ? Appelez-nous : si on peut venir, on vient.</p>
+    </div>
+    <div class="zone-visual reveal">
+      <div class="big">20 km</div>
+      <p>autour de Reims, déplacement inclus dans le devis</p>
+      <div class="sep"></div>
+      <div class="big" style="font-size:2.4rem">7j/7</div>
+      <p>y compris week-ends et jours fériés pour les urgences</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="devis">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Devis rapide</span>
+      <h2>Comment ça se passe</h2>
+      <p>Trois étapes, zéro paperasse inutile.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Vous appelez ou décrivez votre besoin</h3>
+        <p>Par téléphone ou via le formulaire ci-dessous. Une photo du problème aide à préparer l'intervention.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Vous recevez un prix clair</h3>
+        <p>Estimation immédiate par téléphone pour les dépannages courants, devis détaillé sous 24 h pour les travaux.</p>
+      </div>
+      <div class="step reveal">
+        <h3>On intervient au créneau convenu</h3>
+        <p>L'artisan arrive équipé, réalise les travaux et vous explique ce qui a été fait. Règlement après intervention.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section id="avis">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Avis clients</span>
+      <h2>Ils nous ont fait confiance</h2>
+    </div>
+    <div class="reviews-grid">
+      <article class="review reveal">
+        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+        <p>« Fuite sous l'évier un dimanche matin, dépannage dans la journée. Prix annoncé au téléphone, respecté à l'euro près. »</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">SM</span>
+          <div><strong>Sophie M.</strong><span>Reims — dépannage fuite</span></div>
+        </footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+        <p>« Remplacement de notre chauffe-eau : conseil honnête sur le modèle, pose propre, anciens équipements évacués. Rien à redire. »</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">JD</span>
+          <div><strong>Julien D.</strong><span>Tinqueux — chauffe-eau</span></div>
+        </footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+        <p>« Rénovation complète de la salle de bains. Délais tenus, chantier nettoyé chaque soir, résultat superbe. Je recommande. »</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">CL</span>
+          <div><strong>Claire L.</strong><span>Cormontreuil — salle de bains</span></div>
+        </footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="process" id="faq">
+  <div class="container">
+    <div class="sec-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Vous vous demandez peut-être…</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">Combien coûte un dépannage plomberie à Reims ?<span class="pm"></span></button><div class="faq-a"><p>Le prix dépend du problème : un débouchage simple ou un remplacement de joint ne coûte pas le même prix qu'une recherche de fuite. Dans tous les cas, le tarif vous est annoncé avant l'intervention et le déplacement est inclus dans la zone Reims et périphérie.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Intervenez-vous le week-end et les jours fériés ?<span class="pm"></span></button><div class="faq-a"><p>Oui, pour les urgences (fuite, dégât des eaux, panne d'eau chaude) nous intervenons 7 jours sur 7, y compris les jours fériés.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Le devis est-il vraiment gratuit ?<span class="pm"></span></button><div class="faq-a"><p>Oui. L'estimation par téléphone et le devis écrit pour les travaux sont gratuits et sans engagement.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Desservez-vous mon quartier ou ma commune ?<span class="pm"></span></button><div class="faq-a"><p>Nous couvrons Reims et environ 20 km autour : Tinqueux, Cormontreuil, Bétheny, Witry-lès-Reims, Taissy, Saint-Brice-Courcelles et les communes voisines. En dehors de cette zone, appelez-nous, on vous dit tout de suite si c'est possible.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Les travaux sont-ils garantis ?<span class="pm"></span></button><div class="faq-a"><p>Oui. L'entreprise est assurée en responsabilité civile professionnelle et en garantie décennale. Les réparations sont garanties pièces et main-d'œuvre.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / DEVIS ============ -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Besoin d'un plombier maintenant ?</h2>
+      <p class="sub">Le plus rapide reste le téléphone. Pour les travaux planifiés, le formulaire fonctionne très bien aussi — réponse sous 24 h.</p>
+      <div class="contact-direct">
+        <a href="tel:+33326098765">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <span><span class="ck">Téléphone — 7j/7</span>03 26 09 87 65</span>
+        </a>
+        <a href="mailto:contact@plomberie-garnier.fr">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg></span>
+          <span><span class="ck">Email</span>contact@plomberie-garnier.fr</span>
+        </a>
+        <div class="row">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><span class="ck">Zone</span>Reims + 20 km</span>
+        </div>
+      </div>
+    </div>
+    <div class="form-card reveal">
+      <h3>Demander un devis gratuit</h3>
+      <p class="fc-sub">Décrivez votre besoin, on vous rappelle avec un prix.</p>
+      <form id="devisForm" novalidate>
+        <div class="field">
+          <label for="f-name">Nom</label>
+          <input type="text" id="f-name" name="name" placeholder="Votre nom" required>
+        </div>
+        <div class="field">
+          <label for="f-tel">Téléphone</label>
+          <input type="tel" id="f-tel" name="tel" placeholder="06 12 34 56 78" required>
+        </div>
+        <div class="field">
+          <label for="f-type">Type de besoin</label>
+          <select id="f-type" name="type">
+            <option>Dépannage urgent</option>
+            <option>Recherche de fuite</option>
+            <option>Chauffe-eau</option>
+            <option>Salle de bains</option>
+            <option>Débouchage</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Votre besoin</label>
+          <textarea id="f-msg" name="msg" placeholder="Décrivez le problème en quelques mots…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-call" style="width:100%">Envoyer ma demande</button>
+        <p class="form-note">Réponse sous 24 h ouvrées. Vos données ne sont jamais partagées.</p>
+      </form>
+      <div class="form-ok" id="formOk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg>
+        <strong>Demande envoyée !</strong>
+        <p>On vous rappelle au plus vite avec un prix clair.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="top">
+      <a href="#top" class="logo" aria-label="Plomberie Garnier — retour en haut">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#F4711F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+        <span class="name">Plomberie Garnier<small>Reims · Artisan plombier</small></span>
+      </a>
+      <nav class="links" aria-label="Liens de pied de page">
+        <a href="#services">Services</a>
+        <a href="#zones">Zones</a>
+        <a href="#faq">FAQ</a>
+        <a href="tel:+33326098765">03 26 09 87 65</a>
+      </nav>
+    </div>
+    <div class="bottom">
+      <span>Plomberie Garnier — Reims et périphérie</span>
+      <span>Site fictif de démonstration créé par <a href="index.html" style="color:#fff;text-decoration:underline">AMC Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="demo-badge" href="index.html" title="Retour au site AMC Digital">
+  <span class="dot"></span>Démo AMC Digital
+</a>
+
+<script>
+/* ---------- Reveal au scroll ---------- */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+    return;
+  }
+  const obs=new IntersectionObserver(es=>{
+    es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+})();
+
+/* ---------- FAQ accordéon ---------- */
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement, a=item.querySelector('.faq-a'), open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o=>{
+      o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;
+    });
+    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+  });
+});
+
+/* ---------- Formulaire démo (pas d'envoi réel sur cette démo) ---------- */
+(function(){
+  const form=document.getElementById('devisForm'), ok=document.getElementById('formOk');
+  if(!form)return;
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=form.elements['name'].value.trim(), tel=form.elements['tel'].value.trim(), msg=form.elements['msg'].value.trim();
+    if(name.length<2||tel.length<6||msg.length<5){
+      [['name',2],['tel',6],['msg',5]].forEach(([f,min])=>{
+        form.elements[f].style.borderColor = form.elements[f].value.trim().length<min ? '#E5484D' : '';
+      });
+      return;
+    }
+    form.style.display='none';ok.style.display='block';
+  });
+})();
+</script>
+</body>
+</html>
